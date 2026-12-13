@@ -1,0 +1,10 @@
+(function(){var L={"Content Syndication": "content-syndication", "Email Marketing": "email-marketing", "Digital Marketing": "digital-marketing-services", "Account Based Marketing": "account-based-marketing", "Appointment Setting": "appointment-setting", "Sales Prospecting": "sales-prospecting", "HQL Lead Generation": "hql-bant-lead-generation", "BANT Lead Generation": "hql-bant-lead-generation", "Lead Generation Campaigns": "lead-generation-campaigns", "Custom List Building": "custom-list-building", "Data Enrichment": "data-enrichment-services"};
+function mark(){
+document.documentElement.classList.toggle('ray-legal',location.pathname.indexOf('privacy')>-1);
+document.querySelectorAll('a[href$="/404"]').forEach(function(a){a.setAttribute('href','/services/privacy-policy');a.dataset.rayPage='1';var w=document.createTreeWalker(a,4),n,f=1;while(n=w.nextNode()){if(n.nodeValue.trim()){n.nodeValue=f?'Privacy policy':'';f=0}}});document.querySelectorAll('[data-framer-name="Services"] p').forEach(function(p){var s=L[p.textContent.trim()];if(s){p.classList.add('ray-link');p.dataset.ray=s}})}
+new MutationObserver(mark).observe(document.documentElement,{childList:true,subtree:true});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-ray-page]');if(a){e.preventDefault();e.stopImmediatePropagation();location.href='/services/privacy-policy';return}var p=e.target.closest&&e.target.closest('[data-ray]');if(p)location.href='/services/'+p.dataset.ray},true);
+// The site is static, so enquiries open in the visitor's email app.
+document.addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation();var b=[];[].forEach.call(e.target.elements,function(x){if(!x.value||!x.offsetParent||x.type==='submit'||x.type==='button')return;var l=x.closest('label');var n=(l&&l.innerText.trim().split('\n')[0])||x.name;b.push(n+': '+(x.type==='checkbox'?(x.checked?'yes':'no'):x.value))});
+location.href='mailto:info@rayb2b.com?subject='+encodeURIComponent('Website enquiry')+'&body='+encodeURIComponent(b.join('\n'))},true);
+})();

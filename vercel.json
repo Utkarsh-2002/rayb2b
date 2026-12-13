@@ -1,10 +1,221 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": false,
-  "redirects": [
-    { "source": "/about", "destination": "/about-us", "permanent": true },
-    { "source": "/contact-us", "destination": "/contact", "permanent": true },
-    { "source": "/projects", "destination": "/case-studies", "permanent": true },
-    { "source": "/projects/:slug*", "destination": "/case-studies", "permanent": true }
-  ]
+ "cleanUrls": true,
+ "trailingSlash": false,
+ "redirects": [
+  {
+   "source": "/about-us",
+   "destination": "/about",
+   "permanent": true
+  },
+  {
+   "source": "/contact",
+   "destination": "/contact-us",
+   "permanent": true
+  },
+  {
+   "source": "/case-studies",
+   "destination": "/projects",
+   "permanent": true
+  },
+  {
+   "source": "/services",
+   "destination": "/",
+   "permanent": false
+  },
+  {
+   "source": "/content-syndication",
+   "destination": "/services/content-syndication",
+   "permanent": true
+  },
+  {
+   "source": "/email-marketing",
+   "destination": "/services/email-marketing",
+   "permanent": true
+  },
+  {
+   "source": "/account-based-marketing",
+   "destination": "/services/account-based-marketing",
+   "permanent": true
+  },
+  {
+   "source": "/hql-bant-lead-generation",
+   "destination": "/services/hql-bant-lead-generation",
+   "permanent": true
+  },
+  {
+   "source": "/appointment-setting",
+   "destination": "/services/appointment-setting",
+   "permanent": true
+  },
+  {
+   "source": "/custom-list-building",
+   "destination": "/services/custom-list-building",
+   "permanent": true
+  },
+  {
+   "source": "/data-enrichment-services",
+   "destination": "/services/data-enrichment-services",
+   "permanent": true
+  },
+  {
+   "source": "/digital-marketing-services",
+   "destination": "/services/digital-marketing-services",
+   "permanent": true
+  },
+  {
+   "source": "/lead-generation-campaigns",
+   "destination": "/services/lead-generation-campaigns",
+   "permanent": true
+  },
+  {
+   "source": "/sales-prospecting",
+   "destination": "/services/sales-prospecting",
+   "permanent": true
+  },
+  {
+   "source": "/privacy-policy",
+   "destination": "/services/privacy-policy",
+   "permanent": true
+  },
+  {
+   "source": "/2026-edelman-linkedin-b2b-thought-leadership-impact-report",
+   "destination": "/blog/2026-edelman-linkedin-b2b-thought-leadership-impact-report",
+   "permanent": true
+  },
+  {
+   "source": "/best-b2b-lead-generation-companies-2026",
+   "destination": "/blog/best-b2b-lead-generation-companies-2026",
+   "permanent": true
+  },
+  {
+   "source": "/b2b-lead-generation-campaign-brief",
+   "destination": "/blog/b2b-lead-generation-campaign-brief",
+   "permanent": true
+  },
+  {
+   "source": "/b2b-lead-generation-strategy-repeatable-pipeline-2027",
+   "destination": "/blog/b2b-lead-generation-strategy-repeatable-pipeline-2027",
+   "permanent": true
+  },
+  {
+   "source": "/b2b-marketing-outsourcing-in-house-vs-external",
+   "destination": "/blog/b2b-marketing-outsourcing-in-house-vs-external",
+   "permanent": true
+  },
+  {
+   "source": "/how-to-build-a-b2b-content-audit-that-improves-pipeline-contribution-in-2027",
+   "destination": "/blog/how-to-build-a-b2b-content-audit-that-improves-pipeline-contribution-in-2027",
+   "permanent": true
+  },
+  {
+   "source": "/b2b-marketing-2027-budget-allocation-how-to-invest-across-the-buyer-journey",
+   "destination": "/blog/b2b-marketing-2027-budget-allocation-how-to-invest-across-the-buyer-journey",
+   "permanent": true
+  },
+  {
+   "source": "/b2b-buying-committee-mapping-complex-deals",
+   "destination": "/blog/b2b-buying-committee-mapping-complex-deals",
+   "permanent": true
+  },
+  {
+   "source": "/how-to-build-an-integrated-b2b-marketing-campaign",
+   "destination": "/blog/how-to-build-an-integrated-b2b-marketing-campaign",
+   "permanent": true
+  },
+  {
+   "source": "/b2b-marketing-automation-workflows-improve-efficiency",
+   "destination": "/blog/b2b-marketing-automation-workflows-improve-efficiency",
+   "permanent": true
+  },
+  {
+   "source": "/thought-leadership-marketing-building-b2b-authority",
+   "destination": "/blog/thought-leadership-marketing-building-b2b-authority",
+   "permanent": true
+  },
+  {
+   "source": "/b2b-buyer-intent-data-what-to-verify",
+   "destination": "/blog/b2b-buyer-intent-data-what-to-verify",
+   "permanent": true
+  },
+  {
+   "source": "/b2b-lead-routing-right-sales-representative",
+   "destination": "/blog/b2b-lead-routing-right-sales-representative",
+   "permanent": true
+  },
+  {
+   "source": "/b2b-sales-territory-planning-account-coverage",
+   "destination": "/blog/b2b-sales-territory-planning-account-coverage",
+   "permanent": true
+  },
+  {
+   "source": "/bant-lead-qualification-when-it-works-and-alternatives",
+   "destination": "/blog/bant-lead-qualification-when-it-works-and-alternatives",
+   "permanent": true
+  },
+  {
+   "source": "/b2b-appointment-setting-qualified-meetings",
+   "destination": "/blog/b2b-appointment-setting-qualified-meetings",
+   "permanent": true
+  },
+  {
+   "source": "/sales-lead-qualification-checklist-sdr-teams",
+   "destination": "/blog/sales-lead-qualification-checklist-sdr-teams",
+   "permanent": true
+  },
+  {
+   "source": "/b2b-data-enrichment-a-practical-guide-to-cleaner-more-usable-leads",
+   "destination": "/blog/b2b-data-enrichment-a-practical-guide-to-cleaner-more-usable-leads",
+   "permanent": true
+  },
+  {
+   "source": "/account-based-marketing-vs-lead-generation-choosing-the-right-motion",
+   "destination": "/blog/account-based-marketing-vs-lead-generation-choosing-the-right-motion",
+   "permanent": true
+  },
+  {
+   "source": "/b2b-email-outreach-improve-relevance-without-increasing-send-volume",
+   "destination": "/blog/b2b-email-outreach-improve-relevance-without-increasing-send-volume",
+   "permanent": true
+  },
+  {
+   "source": "/content-syndication-platforms-how-to-check-for-real-b2b-audiences",
+   "destination": "/blog/content-syndication-platforms-how-to-check-for-real-b2b-audiences",
+   "permanent": true
+  },
+  {
+   "source": "/sales-qualified-lead-sql-how-to-identify-buyers-worth-pursuing",
+   "destination": "/blog/sales-qualified-lead-sql-how-to-identify-buyers-worth-pursuing",
+   "permanent": true
+  },
+  {
+   "source": "/mql-to-sql-handoffs-are-breaking-because-the-decision-maker-isnt-one-person",
+   "destination": "/blog/mql-to-sql-handoffs-are-breaking-because-the-decision-maker-isnt-one-person",
+   "permanent": true
+  },
+  {
+   "source": "/b2b-appointment-setting-from-outbound-activity-to-qualified-sales-conversations",
+   "destination": "/blog/b2b-appointment-setting-from-outbound-activity-to-qualified-sales-conversations",
+   "permanent": true
+  },
+  {
+   "source": "/bant-lead-qualification-a-practical-framework-for-b2b-sales",
+   "destination": "/blog/bant-lead-qualification-a-practical-framework-for-b2b-sales",
+   "permanent": true
+  },
+  {
+   "source": "/b2b-content-syndication-buyer-quality-checklist",
+   "destination": "/blog/b2b-content-syndication-buyer-quality-checklist",
+   "permanent": true
+  },
+  {
+   "source": "/b2b-lead-list-building-quality-control-framework",
+   "destination": "/blog/b2b-lead-list-building-quality-control-framework",
+   "permanent": true
+  },
+  {
+   "source": "/mql-vs-sql-marketing-sales-lead-handoffs",
+   "destination": "/blog/mql-vs-sql-marketing-sales-lead-handoffs",
+   "permanent": true
+  }
+ ]
 }
