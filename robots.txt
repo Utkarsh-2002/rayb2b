@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://operatorx.framer.website/sitemap.xml
+Sitemap: https://rayb2b.com/sitemap.xml

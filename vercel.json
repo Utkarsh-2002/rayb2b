@@ -1,1 +1,10 @@
-{ "cleanUrls": true }
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/about", "destination": "/about-us", "permanent": true },
+    { "source": "/contact-us", "destination": "/contact", "permanent": true },
+    { "source": "/projects", "destination": "/case-studies", "permanent": true },
+    { "source": "/projects/:slug*", "destination": "/case-studies", "permanent": true }
+  ]
+}
