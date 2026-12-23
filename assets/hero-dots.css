@@ -151,3 +151,17 @@ p.ray-intro, p.ray-card-p { display: block; color: #fff !important; }
 p.ray-intro { margin-top: 20px !important; }
 h3 + p.ray-intro { color: #000 !important; }
 .ray-slink { color: inherit !important; text-decoration: none !important; }
+
+/* ray-intro-10: logo mark on the intro screen, menu dots stay underneath it */
+.ray-dots { z-index: 9 !important; }
+.framer-kRYXF .framer-dxnozc { display: flex !important; flex-direction: row !important; flex-wrap: nowrap !important; align-items: center !important; justify-content: center !important; gap: 24px !important; width: auto !important; }
+.framer-kRYXF .framer-dxnozc::before {
+  --h: 92px;
+  content: ""; flex: none; width: calc(var(--h) * 0.9733); height: var(--h);
+  background: url(/assets/wp/logo.webp) no-repeat;
+  background-size: calc(var(--h) * 2.8807) auto;
+  background-position: calc(var(--h) * -0.0761) calc(var(--h) * -0.0329);
+  animation: ray-mark-in .9s cubic-bezier(.22,1,.36,1) both;
+}
+@keyframes ray-mark-in { from { opacity: 0; transform: translateY(60px); filter: blur(10px); } to { opacity: 1; transform: none; filter: blur(0); } }
+@media (max-width: 809.98px) { .framer-kRYXF .framer-dxnozc { gap: 14px !important; } .framer-kRYXF .framer-dxnozc::before { --h: 50px; } }
