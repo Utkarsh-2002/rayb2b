@@ -68,3 +68,78 @@ body:has(.framer-x0f5xz) .ray-label { font: 600 14px/16px "Geist Mono", monospac
   body:has(.framer-x0f5xz) .ray-copy { width: 620px; top: 50vh; transform: translateY(-50%); }
   .ray-copy .ray-lead { font-size: 40px; line-height: 40px; white-space: normal; }
 }
+
+/* ray-content: home page copy sections */
+.ray-intro { display: block; margin-top: 20px; max-width: 640px; font: 500 16px/24px "Inter Display", sans-serif !important; letter-spacing: .01em !important; text-transform: none !important; color: inherit; opacity: .75; }
+.ray-card-p { display: block; margin-top: 12px; font: 500 16px/24px "Inter Display", sans-serif !important; letter-spacing: .01em !important; text-transform: none !important; opacity: .75; }
+.ray-sec { width: 100%; box-sizing: border-box; padding: 100px 60px; flex: none; position: relative; z-index: 2; font: 500 16px/24px "Inter Display", sans-serif; letter-spacing: .01em; }
+.ray-light { background: #f5f5f5; color: #000; --line: rgba(0,0,0,.12); }
+.ray-dark { background: #000; color: #fff; --line: rgba(255,255,255,.14); }
+.ray-join { padding-top: 0; padding-bottom: 20px; }
+.ray-wrap { max-width: 1392px; margin: 0 auto; }
+.ray-sec p { margin: 0; }
+.ray-sec h2, .ray-sec h3, .ray-sec summary, .ray-steps span { font-family: "Clash Grotesk", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: .01em; }
+.ray-sec h2 { margin: 0 0 48px; max-width: 900px; font-size: 60px; line-height: 1; }
+.ray-sec h3 { margin: 0 0 12px; font-size: 24px; line-height: 1; }
+.ray-sec table { width: 100%; border-collapse: collapse; text-align: left; }
+.ray-sec th, .ray-sec td { padding: 18px 24px 18px 0; border-top: 1px solid var(--line); vertical-align: top; }
+.ray-sec th { width: 30%; font-weight: 600; text-align: left; }
+.ray-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+.ray-cols th { width: 42%; }
+.ray-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.ray-cards div { border: 1px solid var(--line); padding: 32px; }
+.ray-cards p, .ray-steps p, .ray-faq details p, .ray-sub { opacity: .75; }
+.ray-eyebrow { font: 600 14px/14px "Geist Mono", monospace; text-transform: uppercase; letter-spacing: .05em; opacity: .6; margin-bottom: 20px !important; }
+.ray-sec h2:has(+ .ray-sub) { margin-bottom: 20px; }
+.ray-steps { list-style: none; margin: 48px 0 40px; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.ray-steps li { border-top: 1px solid var(--line); padding-top: 24px; }
+.ray-steps span { display: block; font-size: 40px; line-height: 1; }
+.ray-steps small { display: block; font: 600 14px/20px "Geist Mono", monospace; text-transform: uppercase; margin: 16px 0 8px; }
+.ray-btn { display: inline-block; padding: 14px 28px; border-radius: 100px; background: #fff; color: #000; text-decoration: none; }
+.ray-faq details { border-top: 1px solid var(--line); }
+.ray-faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 24px; padding: 24px 0; font-size: 24px; line-height: 1.2; }
+.ray-faq summary::-webkit-details-marker { display: none; }
+.ray-faq summary::after { content: "+"; }
+.ray-faq details[open] summary::after { content: "–"; }
+.ray-faq details p { max-width: 760px; padding-bottom: 24px; }
+@media (max-width: 809px) {
+  .ray-sec { padding: 60px 16px; }
+  .ray-join { padding-top: 0; padding-bottom: 16px; }
+  .ray-sec h2 { font-size: 36px; margin-bottom: 32px; }
+  .ray-cols, .ray-cards, .ray-steps { grid-template-columns: 1fr; gap: 24px; }
+  .ray-sec th, .ray-sec td { display: block; width: auto !important; padding: 0; border: 0; }
+  .ray-sec th { padding-top: 16px; border-top: 1px solid var(--line); }
+  .ray-sec td { padding: 4px 0 16px; }
+  .ray-faq summary { font-size: 18px; }
+}
+body:has(.framer-x0f5xz) .framer-cashfs-container { display: none !important; }
+@media (min-width: 810px) { body:has(.framer-x0f5xz) .framer-1il09um .framer-1yqu35h { width: 340px !important; max-width: 340px !important; } }
+
+/* ray-hero-8: animated headline and hero copy from the document */
+.framer-x0f5xz ~ .framer-1h6xy48, body:has(.framer-x0f5xz) .framer-1h6xy48 { visibility: visible !important; }
+body:has(.framer-x0f5xz) .framer-1h6xy48 .framer-1s0vojp, .ray-copy, .ray-label { display: none !important; }
+.ray-hero { position: relative; z-index: 3; box-sizing: border-box; width: 100%; color: #fff; text-align: center; padding: 0 16px; font: 500 16px/24px "Inter Display", sans-serif; letter-spacing: .01em; }
+.ray-hero h1 { margin: 24px 0 0; font: 600 22px/26px "Clash Grotesk", sans-serif; letter-spacing: .01em; text-transform: uppercase; }
+.ray-hero p { margin: 12px 0 0; }
+.ray-hero .ray-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+.ray-hero a { padding: 12px 28px; border-radius: 100px; border: 1px solid #fff; color: #fff; text-decoration: none; }
+.ray-hero a:first-child { background: #fff; color: #000; }
+.ray-hero .ray-proof { margin-top: 32px; font-size: 14px; line-height: 22px; opacity: .72; }
+.ray-hero .ray-sr { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  body:has(.framer-x0f5xz) .framer-1h6xy48 { display: flex !important; flex-direction: column !important; flex-wrap: nowrap !important; justify-content: center !important; align-items: center !important; gap: 0 !important; padding: 80px 24px 0 !important; box-sizing: border-box; }
+  body:has(.framer-x0f5xz) .framer-1h6xy48 > .framer-1uc841u-container { position: relative !important; inset: auto !important; transform: none !important; flex: none !important; height: auto !important; }
+  .ray-hero { max-width: 720px; }
+}
+@media (max-width: 1199.98px) {
+  body:has(.framer-x0f5xz) .framer-1h6xy48 > .framer-1uc841u-container { width: 100% !important; }
+  body:has(.framer-x0f5xz) .framer-1uc841u-container h1, body:has(.framer-x0f5xz) .framer-1uc841u-container h1 ~ * { text-align: center; }
+  body:has(.framer-x0f5xz) .framer-1uc841u-container [aria-hidden] { align-items: center !important; }
+  body:has(.framer-x0f5xz) .framer-1uc841u-container [aria-hidden] > div { align-items: center !important; text-align: center !important; }
+}
+@media (min-width: 1200px) {
+  body:has(.framer-x0f5xz) .framer-1h6xy48 { display: flex !important; flex-direction: column !important; justify-content: center !important; align-items: flex-start !important; gap: 0 !important; padding: 75px 60px 0 303px !important; box-sizing: border-box; }
+  body:has(.framer-x0f5xz) .framer-1h6xy48 > .framer-1uc841u-container { position: relative !important; inset: auto !important; transform: none !important; flex: none !important; width: 100% !important; height: auto !important; }
+  .ray-hero { max-width: 660px; padding: 0; text-align: left; }
+  .ray-hero .ray-actions { justify-content: flex-start; }
+}
