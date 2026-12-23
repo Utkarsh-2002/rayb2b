@@ -1,5 +1,6 @@
 {
  "cleanUrls": true,
+  "headers": [{"source": "/(.*)", "has": [{"type": "host", "value": "rayb2b-kappa.vercel.app"}], "headers": [{"key": "X-Robots-Tag", "value": "noindex"}]}],
  "trailingSlash": false,
  "redirects": [
   {

@@ -143,3 +143,11 @@ body:has(.framer-x0f5xz) .framer-1h6xy48 .framer-1s0vojp, .ray-copy, .ray-label 
   .ray-hero { max-width: 660px; padding: 0; text-align: left; }
   .ray-hero .ray-actions { justify-content: flex-start; }
 }
+
+
+/* ray-seo-9 */
+.ray-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+p.ray-intro, p.ray-card-p { display: block; color: #fff !important; }
+p.ray-intro { margin-top: 20px !important; }
+h3 + p.ray-intro { color: #000 !important; }
+.ray-slink { color: inherit !important; text-decoration: none !important; }
