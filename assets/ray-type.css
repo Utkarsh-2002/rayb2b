@@ -130,3 +130,20 @@
 [style^="font-size: 120px"],[style*="; font-size: 120px"]{font-size:77px !important}
 .framer-1uc841u-container svg{display:none !important}
 @media (max-width:1199.98px){.ray-video{object-position:66% 50% !important}}
+
+/* ray-update-19: earlier footer colours removed, light orange ray */
+footer:has([data-framer-name="Navigation + description"]) { background: #000 !important; }
+footer [data-framer-name="Image container"] { display: flex !important; visibility: visible !important; opacity: 1 !important; mix-blend-mode: normal !important; isolation: isolate; background: #000 !important; }
+footer [data-framer-name="Image container"]::after { content: ""; position: absolute; inset: 0; z-index: 2; background: #ffba78; mix-blend-mode: multiply; pointer-events: none; }
+footer [data-framer-name="Image container"] img { filter: brightness(2.2); }
+footer [data-framer-name="Image container"] [data-framer-name="Dark overlay"] { display: none !important; }
+footer > video.ray-footer-video { display: none !important; }
+footer [data-framer-name="Navigation section"] > div:first-child p { --framer-text-color: #ffb26b; color: #ffb26b !important; }
+/* rotating headline: the new phrases are longer */
+.framer-1uc841u-container [aria-hidden] > * { font-size: clamp(22px, 5.2vw, 60px) !important; line-height: 1.1 !important; }
+.framer-1uc841u-container [aria-hidden] > * > span:nth-child(2) { height: 1.1em !important; }
+
+/* ray-footer-20: the ray uses the orange sampled from the menu video */
+footer [data-framer-name="Image container"]::after { background: #f06006 !important; }
+footer [data-framer-name="Image container"] img { filter: brightness(2.6) !important; }
+footer [data-framer-name="Navigation section"] > div:first-child p { --framer-text-color: #f06006; color: #f06006 !important; }
