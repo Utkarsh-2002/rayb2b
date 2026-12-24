@@ -14,3 +14,20 @@
   document.body.appendChild(b);
 })();
 
+
+/* ray-video-11 */
+(function () {
+  function add() {
+    var box = document.querySelector('.framer-x0f5xz');
+    if (!box || box.querySelector('.ray-video')) return;
+    var v = document.createElement('video');
+    v.className = 'ray-video';
+    v.muted = v.defaultMuted = v.loop = v.autoplay = v.playsInline = true;
+    v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true');
+    v.src = '/assets/hero-video.mp4';
+    box.appendChild(v);
+    var p = v.play(); if (p) p.catch(function () {});
+  }
+  new MutationObserver(add).observe(document.documentElement, { childList: true, subtree: true });
+  add();
+})();
