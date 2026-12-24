@@ -24,7 +24,7 @@
     v.className = 'ray-video';
     v.muted = v.defaultMuted = v.loop = v.autoplay = v.playsInline = true;
     v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true');
-    v.src = '/assets/hero-video.mp4';
+    v.src = '/assets/hero-video-rays.mp4';
     box.appendChild(v);
     var p = v.play(); if (p) p.catch(function () {});
   }
